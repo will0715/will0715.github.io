@@ -121,7 +121,7 @@ code { background: #f1f5f9; padding: 1px 5px; border-radius: 3px; font-size: 90%
 <li>導入 Event Driven Architecture，實現跨領域資料同步與系統解耦</li>
 <li>設計 AWS Cognito Custom Auth Flow，統一 500+ 員工登入體驗</li>
 <li>貨運管理平台 DB schema Design Review，審查其他 SA 設計並提出改善建議</li>
-<li>主導 Trade Billing 系統整合（CargoWise One → 內部平台）串接流程設計，並實作 upsert API；<strong>公司全球發票</strong>皆經此系統處理，2026-05 go-live 後穩定運行</li>
+<li>主導 Trade Billing 系統整合（CargoWise One → 內部平台）的串接流程設計；<strong>公司全球發票</strong>皆經此系統處理，2026 上線後穩定運行</li>
 </ul>
 <p><strong>成本優化</strong></p>
 <ul>
@@ -142,12 +142,11 @@ code { background: #f1f5f9; padding: 1px 5px; border-radius: 3px; font-size: 90%
 <li>ISO 27001 帳號盤點自動化：1 天 → 30 分鐘（<strong>-95%</strong>）</li>
 <li>CIS 基準檢查標準化：建立 Jenkins 10 項 + GitHub 10 項安全組態檢查清單</li>
 <li>以 SonarCloud 推動跨團隊清理無用程式碼：總程式碼行數 <strong>2M → 1.4M（-30%）</strong></li>
-<li>導入 Ruff（Quality Framework）：前端串接等待時間 <strong>-20%</strong></li>
-<li>權限管理 2.0 Policy 重新設計：PM 設定時間 <strong>-20%</strong></li>
+<li>權限管理 Policy 重新設計：PM 設定時間 <strong>-20%</strong></li>
 <li>跨團隊推動 Python 3.9 → 3.13 升級，涵蓋 <strong>5 個 team、約 200 個專案</strong></li>
 <li>重新設計 IT+PM 需求釐清 workflow，簡化 ticket 類型減少開單混亂 — 覆蓋 <strong>平台開發 + PM Team 約 40 人</strong></li>
-<li>導入 Jira automation：<strong>母票 → 子票 cascade auto-assign</strong>、auto-categorize、Jira workflow 串接自動化測試 pipeline — <strong>消除 PM 對子票的手動分流</strong>（原每子票 ~1 min × 全隊規模累積）</li>
-<li>導入 ticket 工時填寫 + 整合 Jira &amp; GitHub API dashboard — Epic 進度、工時、prod support loading 從口頭 standup 轉為<strong>可視化</strong></li>
+<li>導入 Jira 自動化：子票自動分派與分類、串接自動化測試，消除 PM 手動分流</li>
+<li>建立工時與進度 dashboard：Epic 進度、工時與 prod support 負載從口頭回報改為可視化</li>
 <li>編寫 PM 協作指南（後端、EDI 各一份）並用於 PM onboarding 與內部教育訓練，涵蓋角色分工、規格完整度判準、系統限制與故障回報標準 — 降低規格來回、縮短新任 PM 上手期</li>
 <li>用 worklog 資料定位 prod support 佔比高的專案，與 PM/RD 共同設計 self-service 頁面/API 取代 RD 介入 — 該專案 prod support <strong>13/月 → 3/月（-77%）</strong></li>
 </ul>
@@ -157,8 +156,7 @@ code { background: #f1f5f9; padding: 1px 5px; border-radius: 3px; font-size: 90%
 <li>建立公司內部 AI 知識庫，涵蓋後端架構、SA 設計、規格產出、Git 流程、Code Review、部署計畫等開發生命週期；標準化團隊 AI 輔助流程</li>
 <li>建立 AI PR 審查代理：自動對照 Jira 需求與 Confluence 規格檢查 PR 是否完整實作、找出範圍外改動，並依過往正式環境事故清單審查程式碼</li>
 <li>將 AI 嵌入 CI 流程：DB schema 變更自動分析影響面並推送相關負責人，把 AI 從寫 code 輔助推進到流程自動化</li>
-<li>共同主導（2 leads）Legacy 客戶系統（Ruby → Python）跨團隊重構，擔任 TPM + SA 協調 <strong>4 FE + 5 BE + 1 EDI + 1 Data 工程師 + PM 對接</strong>；架構從 server-side render 改為前後端分離、同步流程改為非同步；已上線維運，每月處理<strong>數千筆 shipment 與發票</strong></li>
-<li>AI 輔助規格產出將 migration 文件時間 <strong>6 個月 → 1 個月（-83%）</strong>、整體上線時程 <strong>1 年 → 半年（-50%）</strong>；查詢效能 <strong>10s → 1s（-90%）</strong>、人力維護時間 <strong>-60%</strong></li>
+<li>共同主導 Legacy 客戶系統（Ruby → Python）跨團隊重構，擔任 TPM + SA 協調 4 FE + 5 BE + 1 EDI + 1 Data 工程師與 PM；以 AI 輔助規格產出，文件時間 <strong>6 個月 → 1 個月（-83%）</strong>、上線時程 <strong>1 年 → 半年（-50%）</strong>；查詢效能 <strong>-90%</strong>、人力維護時間 <strong>-60%</strong></li>
 </ul>
 <h4>Supervisor（2022/03 – 2024/02）</h4>
 <ul>
@@ -172,7 +170,6 @@ code { background: #f1f5f9; padding: 1px 5px; border-radius: 3px; font-size: 90%
 <h4>Software Engineer（2020/10 – 2022/02）</h4>
 <ul>
 <li>撰寫新人 Onboarding Plan</li>
-<li>導入 Event Driven Architecture，實現跨領域資料同步</li>
 <li>導入 AWS EventBridge + Lambda，將 EC2 Instance 轉為 Pay-per-use 模式</li>
 <li>開發 microservice RESTful API 與營運管理後台前端（ReactJS）</li>
 <li>Unit test coverage 提升至 <strong>≥ 70%</strong></li>

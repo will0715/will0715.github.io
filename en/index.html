@@ -121,7 +121,7 @@ code { background: #f1f5f9; padding: 1px 5px; border-radius: 3px; font-size: 90%
 <li>Introduced Event-Driven Architecture for cross-domain data sync and system decoupling</li>
 <li>Designed AWS Cognito Custom Auth Flow, unifying login for 500+ employees</li>
 <li>Conducted DB schema design reviews across the freight platform, advising other SAs</li>
-<li>Led integration design for Trade Billing migration (CargoWise One → internal platform) and implemented the upsert API; the system processes <strong>all of the company&#39;s global invoices</strong> — live since May 2026 and running stably</li>
+<li>Led integration design for Trade Billing migration (CargoWise One → internal platform) the system processes <strong>all of the company&#39;s global invoices</strong> and has run stably since its 2026 launch</li>
 </ul>
 <p><strong>Cost Optimization</strong></p>
 <ul>
@@ -142,12 +142,11 @@ code { background: #f1f5f9; padding: 1px 5px; border-radius: 3px; font-size: 90%
 <li>ISO 27001 account audit automation: 1 day → 30 minutes (<strong>-95%</strong>)</li>
 <li>CIS baseline check standardization: 10 Jenkins + 10 GitHub item checklists</li>
 <li>Led a cross-team dead-code cleanup with SonarCloud: total codebase reduced from <strong>2M → 1.4M lines (-30%)</strong></li>
-<li>Introduced Ruff (Quality Framework): frontend integration wait time <strong>-20%</strong></li>
-<li>Permission management 2.0 policy redesign: PM setup time <strong>-20%</strong></li>
+<li>Permission management policy redesign: PM setup time <strong>-20%</strong></li>
 <li>Drove Python 3.9 → 3.13 upgrade across <strong>5 teams, ~200 projects</strong></li>
 <li>Redesigned the IT+PM ticket workflow for requirement clarification, eliminating ticket-type confusion — scope: <strong>~40 people</strong> across platform dev + PM Team</li>
-<li>Introduced Jira automation — <strong>parent-issue cascade auto-assign</strong> (eliminating PM per-sub-task manual triage, originally ~1 min/sub-task at team scale), auto-categorization, and Jira workflow integration with the automated test pipeline</li>
-<li>Introduced ticket worklog tracking + Jira &amp; GitHub API dashboards — Epic progress, time tracking, and prod support loading <strong>visualized</strong> from verbal standups</li>
+<li>Introduced Jira automation: sub-task auto-assignment and categorization, integrated with automated testing — eliminated manual triage by PMs</li>
+<li>Built worklog and progress dashboards: Epic progress, time tracking, and prod support load moved from verbal updates to visual tracking</li>
 <li>Authored PM collaboration guides (backend and EDI) used for PM onboarding and internal training, covering role boundaries, spec-completeness criteria, system constraints, and incident reporting standards — reduced spec rework and shortened new-PM ramp-up</li>
 <li>Used worklog data to identify a high-prod-support project; partnered with PM/RD to design self-service pages / APIs replacing ad-hoc RD interventions — that project&#39;s prod support incidents <strong>13/month → 3/month (-77%)</strong></li>
 </ul>
@@ -157,8 +156,7 @@ code { background: #f1f5f9; padding: 1px 5px; border-radius: 3px; font-size: 90%
 <li>Built an internal AI knowledge base covering backend architecture, SA design, spec production, Git workflow, code review, and deployment planning across the entire development lifecycle; standardized team AI workflows</li>
 <li>Built AI pull-request review agents that check each PR against Jira requirements and Confluence specs, flag out-of-scope changes, and review code against a catalog of past production incidents</li>
 <li>Embedded AI into CI: DB schema changes auto-analyzed for impact scope and routed to the relevant owners — promoting AI from coding assistant to process automation</li>
-<li>Co-led (2 leads) a legacy customer system refactor (Ruby → Python) as TPM + SA, coordinating <strong>4 FE + 5 BE + 1 EDI + 1 Data engineers plus PM</strong>; migrated server-side rendering to front-end / back-end split and synchronous flows to asynchronous; now live, processing <strong>thousands of shipments and invoices per month</strong></li>
-<li>AI-assisted spec production cut migration documentation from <strong>6 months → 1 month (-83%)</strong> and overall delivery from <strong>1 year → 6 months (-50%)</strong>; query performance <strong>10s → 1s (-90%)</strong>, maintenance effort <strong>-60%</strong></li>
+<li>Co-led a legacy customer system refactor (Ruby → Python) as TPM + SA, coordinating 4 FE + 5 BE + 1 EDI + 1 Data engineers and PM; used AI-assisted spec production to cut documentation time from <strong>6 months → 1 month (-83%)</strong> and delivery from <strong>1 year → 6 months (-50%)</strong>; query performance <strong>-90%</strong>, maintenance effort <strong>-60%</strong></li>
 </ul>
 <h4>Supervisor (Mar 2022 – Feb 2024)</h4>
 <ul>
@@ -172,7 +170,6 @@ code { background: #f1f5f9; padding: 1px 5px; border-radius: 3px; font-size: 90%
 <h4>Software Engineer (Oct 2020 – Feb 2022)</h4>
 <ul>
 <li>Authored new-hire onboarding plan</li>
-<li>Introduced Event-Driven Architecture for cross-domain data sync</li>
 <li>Adopted AWS EventBridge + Lambda, converting EC2 instances to pay-per-use</li>
 <li>Built microservice RESTful APIs and the operations admin console frontend (ReactJS)</li>
 <li>Raised unit test coverage to <strong>≥ 70%</strong></li>
